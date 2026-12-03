@@ -6,8 +6,7 @@
 title: Beckham Lab
 tagline: "How bacteria build and cross the membranes that keep them alive"
 description: >-
-  The Beckham Lab at Newcastle University uses cryo-EM to reveal the transport
-  machinery of the bacterial cell envelope — and how pathogens exploit it.
+  We use cryo-EM and molecular microbiology to discover how mycobacteria, including M. tuberculosis, move nutrients and proteins across their unusual outer membrane.
 
 # --- Owner / contact (used in the footer and contact section) ---
 pi_name: Dr Kate Beckham
@@ -33,7 +32,7 @@ social:
 #  - PROJECT site (repo named e.g. "lab-site"):         set baseurl "/lab-site"
 #  - Custom domain: set url to it and baseurl ""
 # ------------------------------------------------------------
-url: ""
+url: "https://beckham-lab-newcastle.github.io"
 baseurl: ""
 
 # --- Build settings ---
