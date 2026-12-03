@@ -16,6 +16,7 @@ description: Selected and full publication list from the Beckham Lab.
 
 <section>
   <div class="wrap">
+    {% include preprints.html %}
     {% for pub in site.data.publications %}
       <div class="pub">
         <div class="year">{{ pub.year }}</div>
