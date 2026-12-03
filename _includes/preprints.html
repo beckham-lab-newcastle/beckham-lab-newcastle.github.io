@@ -1,0 +1,14 @@
+{% if site.data.preprints and site.data.preprints.size > 0 %}
+<h2 style="font-size:1.35rem;margin:0 0 18px;">Preprints</h2>
+{% for pub in site.data.preprints %}
+<div class="pub">
+<div class="year">{{ pub.year }}</div>
+<div>
+{% if pub.venue %}<div class="venue">{{ pub.venue }}</div>{% endif %}
+<h3>{% if pub.link %}<a href="{{ pub.link }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</h3>
+<p class="authors">{{ pub.authors | markdownify | remove: '<p>' | remove: '</p>' }}</p>
+</div>
+</div>
+{% endfor %}
+<h2 style="font-size:1.35rem;margin:48px 0 18px;">Published</h2>
+{% endif %}
