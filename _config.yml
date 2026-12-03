@@ -49,3 +49,5 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - vendor
+  - home-research-boxes.html
+  - lab-site
